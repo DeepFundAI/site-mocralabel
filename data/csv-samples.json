@@ -1,0 +1,55 @@
+{
+  "packs": [
+    {
+      "id": "skincare-4up-pack",
+      "name": "Pack 1: Indie Skincare 4-SKU Line (Letter 4-Up)",
+      "recommendedTemplateId": "letter-4up",
+      "sharedHeader": {
+        "brandName": "VERDANT LABS",
+        "companyRole": "distributed_by",
+        "companyName": "Verdant Botanicals LLC",
+        "streetAddress": "410 Pine St Ste 200",
+        "city": "Portland",
+        "stateCode": "OR",
+        "zipCode": "97204",
+        "aeContactPhone": "503-555-0192",
+        "aeContactElectronic": "https://verdantbotanicals.example/safety"
+      },
+      "csv": "product_name,identity_statement,product_form,net_qty_oz,pdp_shape,pdp_h_in,pdp_w_or_d_in,avail_sq_in,inci_list,may_contain,directions,warnings,pro_only\n\"Barrier Repair Serum\",\"Hydrating Facial Serum\",\"liquid\",\"1\",\"cylindrical\",\"3.0\",\"1.25\",\"11.5\",\"Water (Aqua), Glycerin, Squalane, Niacinamide, Panthenol, Ceramide NP, Phenoxyethanol\",\"\",\"Apply 2-3 drops morning and evening.\",\"\",\"false\"\n\"Ceramide Night Cream\",\"Moisturizing Night Cream\",\"solid_cream\",\"1.7\",\"rectangular\",\"3.0\",\"2.5\",\"24.0\",\"Water (Aqua), Shea Butter, Glycerin, Cetearyl Alcohol, Jojoba Oil, Ceramide NP, Phenoxyethanol\",\"\",\"Smooth onto face and neck nightly.\",\"\",\"false\"\n\"Rose Micellar Water\",\"Gentle Makeup Cleanser\",\"liquid\",\"8\",\"cylindrical\",\"5.5\",\"2.0\",\"34.5\",\"Water (Aqua), Poloxamer 184, Glycerin, Rosa Damascena Flower Water, Panthenol, Sodium Benzoate\",\"\",\"Saturate cotton pad and sweep gently across face.\",\"\",\"false\"\n\"Velvet Cheek Tint\",\"Cream Blush\",\"solid_cream\",\"0.5\",\"circular_top\",\"1.8\",\"1.8\",\"8.0\",\"Caprylic/Capric Triglyceride, Squalane, Candelilla Wax, Tocopherol\",\"CI 77491 (Iron Oxides), CI 77891 (Titanium Dioxide)\",\"Tap onto cheeks with fingertips.\",\"\",\"false\""
+    },
+    {
+      "id": "jar-cap-22806-pack",
+      "name": "Pack 2: Compact 2\"x2\" Travel Jars (Avery 22806)",
+      "recommendedTemplateId": "avery-22806",
+      "sharedHeader": {
+        "brandName": "SOLSTICE MINIS",
+        "companyRole": "manufactured_for",
+        "companyName": "Solstice Beauty Co.",
+        "streetAddress": "880 Broadway Fl 4",
+        "city": "New York",
+        "stateCode": "NY",
+        "zipCode": "10003",
+        "aeContactPhone": "212-555-0148",
+        "aeContactElectronic": "safety@solsticebeauty.example"
+      },
+      "csv": "product_name,identity_statement,product_form,net_qty_oz,pdp_shape,pdp_h_in,pdp_w_or_d_in,avail_sq_in,inci_list,may_contain,directions,warnings,pro_only\n\"Shea Lip Mask\",\"Lip Balm\",\"solid_cream\",\"0.5\",\"circular_top\",\"1.75\",\"1.75\",\"7.5\",\"Shea Butter, Squalane, Ricinus Communis Seed Oil, Tocopherol\",\"\",\"Apply to lips.\",\"\",\"false\"\n\"Oat Hand Salve\",\"Hand Cream\",\"solid_cream\",\"0.75\",\"circular_top\",\"1.8\",\"1.8\",\"8.2\",\"Water, Glycerin, Shea Butter, Oat Kernel Flour, Phenoxyethanol\",\"\",\"Massage into hands.\",\"\",\"false\"\n\"Clay Detox Mini\",\"Face Mask\",\"solid_cream\",\"1\",\"circular_top\",\"1.9\",\"1.9\",\"9.0\",\"Water, Kaolin, Glycerin, Bentonite, Phenoxyethanol\",\"\",\"Apply thin layer 10 min.\",\"\",\"false\"\n\"Cuticle Oil Balm\",\"Nail Balm\",\"solid_cream\",\"0.5\",\"circular_top\",\"1.75\",\"1.75\",\"7.5\",\"Jojoba Oil, Beeswax, Sweet Almond Oil, Tocopherol\",\"\",\"Rub onto cuticles.\",\"\",\"false\""
+    },
+    {
+      "id": "part740-thermal-pack",
+      "name": "Pack 3: Part 740 Warning SKUs (4\"x6\" Thermal)",
+      "recommendedTemplateId": "thermal-4x6",
+      "sharedHeader": {
+        "brandName": "ATELIER PRO",
+        "companyRole": "distributed_by",
+        "companyName": "Atelier Locks Inc.",
+        "streetAddress": "1245 Wilshire Blvd",
+        "city": "Los Angeles",
+        "stateCode": "CA",
+        "zipCode": "90017",
+        "aeContactPhone": "310-555-0174",
+        "aeContactElectronic": "https://atelierlocks.example/contact"
+      },
+      "csv": "product_name,identity_statement,product_form,net_qty_oz,pdp_shape,pdp_h_in,pdp_w_or_d_in,avail_sq_in,inci_list,may_contain,directions,warnings,pro_only\n\"Dry Volume Hair Spray\",\"Texturizing Hair Spray\",\"solid_cream\",\"6\",\"cylindrical\",\"6.0\",\"2.0\",\"37.7\",\"Hydrofluorocarbon 152 A, Alcohol Denat., Rice Starch, VP/VA Copolymer, Panthenol, Fragrance\",\"\",\"Hold 8-10 in from dry hair and mist roots.\",\"740.11a;740.11b\",\"false\"\n\"Chamomile Kids Bubble Bath\",\"Foaming Bubble Bath\",\"liquid\",\"16\",\"cylindrical\",\"7.0\",\"2.5\",\"54.9\",\"Water, Coco-Glucoside, Cocamidopropyl Betaine, Glycerin, Chamomile Extract, Sodium Benzoate\",\"\",\"Pour 1-2 capfuls under running water.\",\"740.17;740.17_children\",\"false\"\n\"Sunless DHA Bronzer\",\"Self-Tanning Drops\",\"liquid\",\"1\",\"cylindrical\",\"3.0\",\"1.25\",\"11.8\",\"Water, Dihydroxyacetone, Propanediol, Glycerin, Caramel, Phenoxyethanol\",\"CI 77491 (Iron Oxides), CI 77492 (Iron Oxides)\",\"Mix 2-4 drops into daily moisturizer.\",\"740.19\",\"false\""
+    }
+  ]
+}

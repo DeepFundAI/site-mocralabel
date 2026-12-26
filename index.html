@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>MoCRALabel Local | US FDA 21 CFR 701/740 & MoCRA § 609 Label Prepress</title>
+  <meta name="description" content="Free 100% offline US FDA cosmetic label compliance & vector prepress tool for 21 CFR 701/740, MoCRA § 609 adverse event contact, INCI sorting, PDP type size, and PDF proofs.">
+  <link rel="canonical" href="https://mocralabel.deepfundai.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MoCRALabel Local | US FDA 21 CFR 701/740 & MoCRA § 609 Label Prepress">
+  <meta property="og:description" content="Free 100% offline US FDA cosmetic label compliance & vector prepress tool for 21 CFR 701/740, MoCRA § 609 adverse event contact, INCI sorting, PDP type size, and PDF proofs.">
+  <meta property="og:url" content="https://mocralabel.deepfundai.com/">
+  <meta property="og:image" content="https://mocralabel.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MoCRALabel Local | US FDA 21 CFR 701/740 & MoCRA § 609 Label Prepress">
+  <meta name="twitter:description" content="Free 100% offline US FDA cosmetic label compliance & vector prepress tool for 21 CFR 701/740, MoCRA § 609 adverse event contact, INCI sorting, PDP type size, and PDF proofs.">
+  <meta name="twitter:image" content="https://mocralabel.deepfundai.com/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./css/mocralabel.css?v=1.0.0">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MoCRALabel Local","applicationCategory":"BusinessApplication","operatingSystem":"Web","softwareVersion":"1.0.0","url":"https://mocralabel.deepfundai.com/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free 100% offline US FDA cosmetic label compliance & vector prepress tool for 21 CFR 701/740, MoCRA § 609 adverse event contact, INCI sorting, PDP type size, and PDF proofs."}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-wrap" href="./">
+        <span class="brand-mark">§609</span>
+        <span>
+          <span class="brand-title">MoCRALabel Local</span>
+          <span class="brand-sub">US FDA 21 CFR 701 / 740 &amp; MoCRA § 609 Prepress Studio</span>
+        </span>
+      </a>
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a class="nav-pill active" href="./">Cosmetic Workbench</a>
+        <a class="nav-pill" href="./batch-csv/">Batch CSV Studio</a>
+        <a class="nav-pill" href="./fda-cosmetic-guide/">21 CFR 701/740 Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclosure-strip" role="note">Statutory Disclosure — MoCRA § 609(b) (21 U.S.C. § 364e(b)): FDA has not finalized a federal fragrance allergen rule as of December 2026; generic "Fragrance"/"Parfum" remains lawful under 21 CFR § 701.3(a). MoCRA § 609(a) domestic adverse event contact (eff. Dec 29, 2024) and § 609(c) licensed-professional labeling (eff. Dec 29, 2023) ARE enforced. 21 CFR § 740.18 remains stayed (47 FR 7829). Client-side prepress only — not legal advice.</div>
+    <section class="hero-banner">
+      <div>
+        <h1>US FDA 21 CFR 701 / 740 &amp; MoCRA § 609 Cosmetic Label Prepress</h1>
+        <p>100% offline browser workbench for skincare, haircare, aerosols, cartons &amp; salon-pro SKUs — exact INCI sorting, PDP type-size geometry lock, verbatim Part 740 warnings, and vector PDF proofs.</p>
+      </div>
+      <div class="badge-row">
+        <span class="badge ok">100% Client-Side</span>
+        <span class="badge">MoCRA § 609(a)/(c)</span>
+        <span class="badge neutral">21 CFR 701 + 740</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">1. Load Compliant Cosmetic Preset &amp; Select Print Die <span id="pdpSummaryBadge" class="badge">PDP: --</span></h2>
+      <div id="presetBar" class="chip-group"></div>
+      <div class="sub-label">Label Die / Print Sheet (Strict Statutory Cap-Height &amp; x-Height Floor)</div>
+      <div id="templateBar" class="chip-group"></div>
+    </section>
+
+    <div class="grid-main">
+      <div>
+        <section class="card">
+          <h2 class="card-title">2. Principal Display Panel (21 CFR 701.10, 701.11, 701.13 &amp; FPLA)</h2>
+          <div class="form-grid">
+            <label class="field">Brand Name <input id="fBrandName" type="text" placeholder="e.g. VERDANT LABS"></label>
+            <label class="field">Product Name * <input id="fProductName" type="text" placeholder="e.g. Botanical Barrier Repair Serum"></label>
+            <label class="field">Bold Statement of Identity (701.11) * <input id="fIdentityStatement" type="text" placeholder="e.g. Hydrating Facial Serum"></label>
+            <label class="field">Cosmetic Subtitle (Appearance Only) <input id="fSubtitle" type="text" placeholder="e.g. Moisturizes dry skin"></label>
+            <label class="field">PDP Container Shape (701.10)
+              <select id="fPdpShape">
+                <option value="rectangular">Rectangular Side / Carton (H x W)</option>
+                <option value="cylindrical">Cylindrical Bottle / Can (0.40 x H x pi D)</option>
+                <option value="circular_top">Circular Jar Lid / Top (pi r^2)</option>
+              </select>
+            </label>
+            <label class="field">Product Form (701.13(a))
+              <select id="fProductForm">
+                <option value="liquid">Liquid (Fluid Measure: FL OZ / mL)</option>
+                <option value="solid_cream">Solid / Cream / Aerosol (Weight: NET WT OZ / g)</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-grid-3 mt-8">
+            <label class="field" id="wrapPdpH">PDP Height (in) * <input id="fPdpHeightIn" type="number" step="0.05"></label>
+            <label class="field" id="wrapPdpW">PDP Width (in) * <input id="fPdpWidthIn" type="number" step="0.05"></label>
+            <label class="field" id="wrapPdpD">Diameter (in) * <input id="fPdpDiameterIn" type="number" step="0.05"></label>
+            <label class="field">Available Surface (sq in, opt.) <input id="fAvailSurface" type="number" step="0.1" placeholder="Auto from container"></label>
+            <label class="field">Net Qty (fl oz or oz) * <input id="fNetQtyValue" type="number" step="0.05"></label>
+            <label class="field">Custom Dual Net Qty (opt.) <input id="fNetQtyOverride" type="text" placeholder="Auto FPLA dual"></label>
+          </div>
+          <div class="check-row">
+            <label class="check-label"><input id="fBlownEmbossed" type="checkbox"> Blown / Embossed Net Qty (+1/16" per 701.13(i))</label>
+            <label class="check-label"><input id="fProOnly" type="checkbox"> MoCRA § 609(c) Licensed Professionals Only</label>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">3. INCI Ingredient Declaration (21 CFR 701.3 &amp; 701.30) <span id="inciTotalBadge" class="badge">100.00%</span></h2>
+          <div class="chip-group">
+            <button type="button" class="chip" id="btnModeFormula" data-inci-mode="formulation">Formulation % Mode (100.00% Auto-Sort)</button>
+            <button type="button" class="chip" id="btnModePresorted" data-inci-mode="presorted">Pre-Sorted INCI Mode</button>
+          </div>
+          <div id="formulaPane" class="mt-8">
+            <div class="muted-txt">Integer basis points (10000 = 100.00% exact). Auto-sorts &gt;1.00% descending -&gt; &lt;=1.00% -&gt; Color Additives per 21 CFR 701.3(f).</div>
+            <div id="formulaList" class="row-editor mt-8"></div>
+            <button type="button" id="btnAddIngredient" class="btn btn-sm mt-8">+ Add Ingredient Row</button>
+          </div>
+          <div id="presortedPane" class="mt-8 hidden">
+            <label class="field">Pre-Sorted INCI List (comma-separated, descending predominance)
+              <textarea id="fPresortedInci" rows="4" placeholder="Water (Aqua), Glycerin, Squalane..."></textarea>
+            </label>
+          </div>
+          <div class="form-grid mt-10">
+            <label class="field span-full">May Contain (+/-) — Color Additives ONLY (21 CFR 701.3(g))
+              <input id="fMayContain" type="text" placeholder="e.g. CI 77491 (Iron Oxides), CI 77891 (Titanium Dioxide)">
+            </label>
+          </div>
+          <div class="check-row">
+            <label class="check-label"><input id="fEuAllergenCheck" type="checkbox"> Voluntary EU/IFRA 24 Allergen Readiness Check (Non-Blocking · Pending FDA § 609(b))</label>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">4. Mandatory Warnings (21 CFR Part 740 &amp; 21 U.S.C. § 361(a))</h2>
+          <div class="muted-txt">All Part 740 warnings render bold at &gt;= 1/16" (4.50 pt) per 740.2(a) — never reduced to 1/32" even on &lt;12 sq in packages.</div>
+          <div class="check-row">
+            <label class="check-label"><input id="fWarn740_10" type="checkbox"> 740.10 Unsubstantiated Safety (PDP)</label>
+            <label class="check-label"><input id="fWarn740_11a" type="checkbox"> 740.11(a) Self-Pressurized Aerosol</label>
+            <label class="check-label"><input id="fWarn740_11b" type="checkbox"> 740.11(b) Halocarbon/Hydrocarbon Propellant</label>
+            <label class="check-label"><input id="fWarn740_12" type="checkbox"> 740.12 Feminine Deodorant Spray</label>
+            <label class="check-label"><input id="fWarn740_17" type="checkbox"> 740.17 Foaming Detergent Bath</label>
+            <label class="check-label"><input id="fWarn740_19" type="checkbox"> 740.19 Suntanning / DHA Self-Tanner</label>
+            <label class="check-label"><input id="fWarn361a" type="checkbox"> 21 U.S.C. § 361(a) Coal-Tar Hair Dye</label>
+          </div>
+          <div id="warnSubOptions" class="form-grid mt-8">
+            <div id="sub740_11a" class="field span-full hidden">
+              <span>740.11(a) Aerosol Variants</span>
+              <div class="check-row">
+                <label class="check-label"><input id="fW11aChildren" type="checkbox"> (a)(2) Children ("except under adult supervision")</label>
+                <label class="check-label"><input id="fW11aGlass" type="checkbox"> (a)(3) Glass container ("break" for "puncture")</label>
+                <label class="check-label"><input id="fW11aNonSpray" type="checkbox"> (a)(4) Non-spray (omit "Avoid spraying in eyes")</label>
+              </div>
+            </div>
+            <label id="sub740_11b" class="field span-full hidden">740.11(b)(2) Propellant Exemption
+              <select id="fW11bExemption">
+                <option value="none">No exemption (include 740.11(b) warning)</option>
+                <option value="foam_under_10pct">(i) Foam/cream with &lt;10% propellant</option>
+                <option value="barrier_container">(ii) Physical barrier container</option>
+                <option value="metered_under_2oz">(iii) &lt;2 oz metered valve</option>
+                <option value="under_half_oz">(iv) Net quantity &lt; 1/2 oz</option>
+              </select>
+            </label>
+            <div id="sub740_12" class="field span-full hidden">
+              <label class="check-label"><input id="fW12Propellant" type="checkbox" checked> Contains liquefied gas propellant (includes "Spray at least 8 inches from skin")</label>
+            </div>
+            <div id="sub740_17" class="field span-full hidden">
+              <div class="check-row">
+                <label class="check-label"><input id="fW17Adult" type="checkbox"> Exclusively adult-labeled (740.17(b) exempt)</label>
+                <label class="check-label"><input id="fW17Children" type="checkbox"> (c) Intended for children ("except under adult supervision")</label>
+              </div>
+            </div>
+          </div>
+          <div class="form-grid mt-10">
+            <label class="field span-full">Directions for Use <textarea id="fDirections" rows="2"></textarea></label>
+            <label class="field span-full">Cosmetic Marketing Claims (Scanned for OTC Drug Claims per 21 U.S.C. § 321(g))
+              <textarea id="fMarketingClaims" rows="2"></textarea>
+            </label>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">5. Business Identity (21 CFR 701.12) &amp; MoCRA § 609(a) Adverse Event Contact</h2>
+          <div class="form-grid">
+            <label class="field">Business Qualifier (701.12(c))
+              <select id="fCompanyRole">
+                <option value="manufacturer">Manufacturer (No qualifier)</option>
+                <option value="distributed_by">Distributed by ...</option>
+                <option value="manufactured_for">Manufactured for ...</option>
+              </select>
+            </label>
+            <label class="field">Corporate / Business Name * <input id="fCompanyName" type="text"></label>
+            <label class="field">Street Address <input id="fStreetAddress" type="text"></label>
+            <label class="field">City * <input id="fCity" type="text"></label>
+            <label class="field">US State (2-letter) * <input id="fStateCode" type="text" placeholder="OR"></label>
+            <label class="field">US ZIP Code * <input id="fZipCode" type="text" placeholder="97204"></label>
+            <label class="field">Country (US or Foreign) <input id="fCountry" type="text" value="US"></label>
+            <label class="field">MoCRA § 609(a) US 10-Digit Phone <input id="fAePhone" type="text" placeholder="503-555-0192"></label>
+            <label class="field">MoCRA § 609(a) Electronic Contact (https:// or email) <input id="fAeElectronic" type="text" placeholder="https://brand.example/safety"></label>
+            <label class="field">Separate US Domestic AE Address (opt.) <input id="fAeAddress" type="text" placeholder="123 Main St, Portland, OR 97204"></label>
+          </div>
+          <div class="check-row">
+            <label class="check-label"><input id="fOmitStreet" type="checkbox"> Omit street (listed in current city/phone directory per 701.12(d))</label>
+            <label class="check-label"><input id="fUseBizForAe" type="checkbox" checked> Use US domestic business address for MoCRA § 609(a)</label>
+          </div>
+        </section>
+      </div>
+
+      <div class="sticky-col">
+        <section class="card">
+          <h2 class="card-title">Live Vector Prepress Preview <span id="statusBadge" class="badge ok">COMPLIANT</span></h2>
+          <div id="geometrySummary" class="muted-txt"></div>
+          <div id="svgStage" class="svg-stage mt-8"></div>
+          <div id="auditPanel" class="mt-8"></div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">Pure Client-Side Exports ($0 · No Watermark)</h2>
+          <div class="export-grid">
+            <button type="button" id="btnExportLetterPdf" class="btn btn-primary span-full">Download US Letter 1:1 Proof PDF (6-in / 150-mm Ruler)</button>
+            <button type="button" id="btnExportThermalPdf" class="btn btn-dark span-full">Download 4" x 6" Thermal Roll Vector PDF</button>
+            <button type="button" id="btnExportSvg" class="btn">Download Vector SVG</button>
+            <button type="button" id="btnExportPng" class="btn">Download 300 DPI PNG</button>
+            <button type="button" id="btnExportJson" class="btn">Save JSON Backup</button>
+            <label class="btn file-btn">Restore JSON Backup<input id="fileImportJson" type="file" accept=".json,application/json"></label>
+          </div>
+          <div id="exportStatus" class="status-line mt-8 hidden"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-bar">
+    <div class="footer-disclaimer">Statutory Disclosure — MoCRA § 609(b) (21 U.S.C. § 364e(b)): FDA has not finalized a federal fragrance allergen rule as of December 2026; generic "Fragrance"/"Parfum" remains lawful under 21 CFR § 701.3(a). MoCRA § 609(a) domestic adverse event contact (eff. Dec 29, 2024) and § 609(c) licensed-professional labeling (eff. Dec 29, 2023) ARE enforced. 21 CFR § 740.18 remains stayed (47 FR 7829). Client-side prepress only — not legal advice.</div>
+    <div>MoCRALabel Local v1.0.0 · 100% Client-Side · 21 CFR 701/740 + MoCRA § 609 · Zero Upload · Zero Watermark · Zero Cookies</div>
+  </footer>
+  <script type="module" src="./js/app-main.mjs?v=1.0.0"></script>
+</body>
+</html>

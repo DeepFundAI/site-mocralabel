@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>Batch CSV Cosmetic Labels — Avery 5163, 5164, 22806, 4-Up & 4x6 PDF</title>
+  <meta name="description" content="Audit and print up to 100 US FDA 21 CFR 701/740 + MoCRA § 609 cosmetic SKUs offline onto Avery 5163, 5164, 22806, Letter 4-Up, or 4x6 thermal vector PDFs.">
+  <link rel="canonical" href="https://mocralabel.deepfundai.com/batch-csv/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Batch CSV Cosmetic Labels — Avery 5163, 5164, 22806, 4-Up & 4x6 PDF">
+  <meta property="og:description" content="Audit and print up to 100 US FDA 21 CFR 701/740 + MoCRA § 609 cosmetic SKUs offline onto Avery 5163, 5164, 22806, Letter 4-Up, or 4x6 thermal vector PDFs.">
+  <meta property="og:url" content="https://mocralabel.deepfundai.com/batch-csv/">
+  <meta property="og:image" content="https://mocralabel.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Batch CSV Cosmetic Labels — Avery 5163, 5164, 22806, 4-Up & 4x6 PDF">
+  <meta name="twitter:description" content="Audit and print up to 100 US FDA 21 CFR 701/740 + MoCRA § 609 cosmetic SKUs offline onto Avery 5163, 5164, 22806, Letter 4-Up, or 4x6 thermal vector PDFs.">
+  <meta name="twitter:image" content="https://mocralabel.deepfundai.com/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/mocralabel.css?v=1.0.0">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MoCRALabel Local","applicationCategory":"BusinessApplication","operatingSystem":"Web","softwareVersion":"1.0.0","url":"https://mocralabel.deepfundai.com/batch-csv/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Audit and print up to 100 US FDA 21 CFR 701/740 + MoCRA § 609 cosmetic SKUs offline onto Avery 5163, 5164, 22806, Letter 4-Up, or 4x6 thermal vector PDFs."}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-wrap" href="../">
+        <span class="brand-mark">§609</span>
+        <span>
+          <span class="brand-title">MoCRALabel Local</span>
+          <span class="brand-sub">US FDA 21 CFR 701 / 740 &amp; MoCRA § 609 Prepress Studio</span>
+        </span>
+      </a>
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a class="nav-pill" href="../">Cosmetic Workbench</a>
+        <a class="nav-pill active" href="../batch-csv/">Batch CSV Studio</a>
+        <a class="nav-pill" href="../fda-cosmetic-guide/">21 CFR 701/740 Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="disclosure-strip" role="note">Statutory Disclosure — MoCRA § 609(b) (21 U.S.C. § 364e(b)): FDA has not finalized a federal fragrance allergen rule as of December 2026; generic "Fragrance"/"Parfum" remains lawful under 21 CFR § 701.3(a). MoCRA § 609(a) domestic adverse event contact (eff. Dec 29, 2024) and § 609(c) licensed-professional labeling (eff. Dec 29, 2023) ARE enforced. 21 CFR § 740.18 remains stayed (47 FR 7829). Client-side prepress only — not legal advice.</div>
+    <section class="hero-banner">
+      <div>
+        <h1>Batch CSV Cosmetic Label Studio (Up to 100 SKUs · 100% Offline)</h1>
+        <p>Audit and print up to 100 US FDA 21 CFR 701/740 + MoCRA § 609 cosmetic SKUs directly in your browser onto Avery 5163, Avery 5164, Avery 22806, US Letter 4-Up, or 4" x 6" Thermal Roll PDFs.</p>
+      </div>
+      <div class="badge-row">
+        <span class="badge ok">100 Rows Free Offline</span>
+        <span class="badge">5 Print Dies</span>
+        <span class="badge neutral">Strict Statutory Floors</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">1. Shared Responsible-Person Header &amp; MoCRA § 609(a) Contact</h2>
+      <div class="muted-txt">Applies to every row unless overridden by row-level CSV columns. Editing this header re-audits your existing parsed queue without wiping rows or clearing CSV syntax errors.</div>
+      <div class="form-grid-3 mt-8">
+        <label class="field">Shared Brand Name <input id="bBrandName" type="text"></label>
+        <label class="field">Business Qualifier
+          <select id="bCompanyRole">
+            <option value="distributed_by">Distributed by</option>
+            <option value="manufactured_for">Manufactured for</option>
+            <option value="manufacturer">Manufacturer (no qualifier)</option>
+          </select>
+        </label>
+        <label class="field">Corporate / Business Name * <input id="bCompanyName" type="text"></label>
+        <label class="field">Street Address * <input id="bStreetAddress" type="text"></label>
+        <label class="field">City * <input id="bCity" type="text"></label>
+        <label class="field">US State (2-letter) * <input id="bStateCode" type="text"></label>
+        <label class="field">US ZIP Code * <input id="bZipCode" type="text"></label>
+        <label class="field">MoCRA § 609(a) US Phone <input id="bAePhone" type="text"></label>
+        <label class="field">MoCRA § 609(a) Electronic Contact <input id="bAeElectronic" type="text"></label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">2. Select Print Die &amp; Load Sample Pack (or Upload CSV)</h2>
+      <div id="batchTemplateBar" class="chip-group"></div>
+      <div class="sub-label">Sample CSV Packs (3 Realistic Cosmetic Lines)</div>
+      <div id="packBar" class="chip-group"></div>
+      <div class="mt-8">
+        <label class="field"><span>CSV Content (RFC 4180 · Required columns: <span class="inline-code">product_name, identity_statement, product_form, net_qty_oz, inci_list</span>)</span>
+          <textarea id="csvInput" class="csv-box"></textarea>
+        </label>
+      </div>
+      <div class="check-row">
+        <button type="button" id="btnParseCsv" class="btn btn-primary">Parse &amp; Audit CSV</button>
+        <label class="btn file-btn">Upload .csv File<input id="fileUploadCsv" type="file" accept=".csv,text/csv"></label>
+        <button type="button" id="btnDownloadSampleCsv" class="btn">Download Current CSV</button>
+        <button type="button" id="btnExportBatchPdf" class="btn btn-dark" disabled>Export Vector Batch PDF</button>
+      </div>
+      <div id="batchStatus" class="status-line mt-8">Ready to parse CSV.</div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">3. Per-SKU Compliance &amp; Geometry Audit Queue <span id="batchCountBadge" class="badge neutral">0 rows</span></h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Row</th>
+              <th>Product &amp; Identity</th>
+              <th>PDP &amp; Net Qty (701.13)</th>
+              <th>Typography Lock</th>
+              <th>Status &amp; Findings</th>
+            </tr>
+          </thead>
+          <tbody id="batchTbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-bar">
+    <div class="footer-disclaimer">Statutory Disclosure — MoCRA § 609(b) (21 U.S.C. § 364e(b)): FDA has not finalized a federal fragrance allergen rule as of December 2026; generic "Fragrance"/"Parfum" remains lawful under 21 CFR § 701.3(a). MoCRA § 609(a) domestic adverse event contact (eff. Dec 29, 2024) and § 609(c) licensed-professional labeling (eff. Dec 29, 2023) ARE enforced. 21 CFR § 740.18 remains stayed (47 FR 7829). Client-side prepress only — not legal advice.</div>
+    <div>MoCRALabel Local v1.0.0 · 100% Client-Side · 21 CFR 701/740 + MoCRA § 609 · Zero Upload · Zero Watermark · Zero Cookies</div>
+  </footer>
+  <script type="module" src="../js/app-batch.mjs?v=1.0.0"></script>
+</body>
+</html>

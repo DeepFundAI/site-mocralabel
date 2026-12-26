@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mocralabel.deepfundai.com/sitemap.xml

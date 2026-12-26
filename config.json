@@ -1,0 +1,14 @@
+{
+  "appName": "MoCRALabel Local",
+  "version": "1.0.0",
+  "salesEnabled": false,
+  "checkoutEnabled": false,
+  "freeCsvRowLimit": 100,
+  "standards": [
+    "MoCRA Section 609 (21 U.S.C. § 364e(a)-(c))",
+    "US FDA 21 CFR Part 701 (701.2, 701.3, 701.10-701.13, 701.30)",
+    "US FDA 21 CFR Part 740 (740.2, 740.10-740.19) & 21 U.S.C. § 361(a)",
+    "FPLA 15 U.S.C. § 1453(a)(2) Dual Inch-Pound / SI Metric Net Quantity"
+  ],
+  "mocra609bDisclosure": "Statutory Disclosure — MoCRA § 609(b) (21 U.S.C. § 364e(b)): FDA has not finalized a federal fragrance allergen rule as of December 2026; generic \"Fragrance\"/\"Parfum\" remains lawful under 21 CFR § 701.3(a). MoCRA § 609(a) domestic adverse event contact (eff. Dec 29, 2024) and § 609(c) licensed-professional labeling (eff. Dec 29, 2023) ARE enforced. 21 CFR § 740.18 remains stayed (47 FR 7829). Client-side prepress only — not legal advice."
+}
